@@ -1,5 +1,7 @@
 # optout-scan
 
+[![tests](https://github.com/alikhxn5/optout-scan/actions/workflows/tests.yml/badge.svg)](https://github.com/alikhxn5/optout-scan/actions/workflows/tests.yml)
+
 Find which data brokers actually have you, by reading your own mailbox.
 
 Most opt-out guides hand you two hundred brokers and wish you luck. That list is
